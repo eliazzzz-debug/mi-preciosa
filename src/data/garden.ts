@@ -1,0 +1,28 @@
+import type { GardenPhrase } from "@/types/content";
+
+export const gardenPhrases: readonly GardenPhrase[] = [
+  { id: "calma", text: "Tu calma es un lugar al que se puede volver." },
+  { id: "orden", text: "Hay personas que ordenan el día solo con aparecer." },
+  { id: "sin-ruido", text: "Lo bonito de ti no hace ruido, pero se escucha." },
+  { id: "luz-suave", text: "Si hoy no te sientes brillante, recuerda que las luces suaves también alumbran." },
+  { id: "risa", text: "Tu risa debería tener denominación de origen." },
+  { id: "fuerte", text: "No tienes que ser fuerte todo el tiempo para ser admirable." },
+  { id: "buena-luz", text: "Contigo, hasta lo ordinario tiene buena luz." },
+  { id: "lugar", text: "Eres de esas personas que dejan mejor el lugar al que llegan." },
+  { id: "sensible", text: "Que nadie te convenza de que ser sensible es ser frágil." },
+  { id: "mundo", text: "Existe una versión del mundo en la que todos tienen cerca a alguien como tú." },
+  { id: "sin-darte-cuenta", text: "Lo que das sin darte cuenta es lo que más se agradece." },
+  { id: "mirada", text: "Tu forma de mirar hace que las cosas parezcan dignas de ser miradas." },
+  { id: "ternura", text: "Mereces la ternura que repartes." },
+  { id: "elegancia", text: "Ser tú ya es mucho trabajo, y lo haces con una elegancia que casi nadie nota." },
+  { id: "taza", text: "Hay días en que basta tú y una taza caliente." },
+  { id: "ventana", text: "Tu presencia tiene el efecto de una ventana abierta en una casa cerrada." },
+  { id: "suerte", text: "Qué suerte la de tus días, que te tienen dentro." },
+  { id: "presente", text: "No eres un recuerdo bonito: eres un presente que da gusto." },
+  { id: "admirar", text: "Admirar también es una forma de acompañar." },
+  { id: "idioma", text: "Si la amabilidad fuera un idioma, tú lo hablarías sin acento." },
+  { id: "descanso", text: "Mereces descanso sin culpa y alegría sin pedir permiso." },
+  { id: "despues", text: "Lo mejor de tu compañía se nota después, cuando ya te has ido y aún queda la sonrisa." },
+  { id: "paciencia", text: "Algunas flores solo se abren si nadie las apura. Contigo aprendí a no apurar nada bueno." },
+  { id: "nombre", text: "Lorena. Dicho despacio, suena a algo que se queda." },
+];

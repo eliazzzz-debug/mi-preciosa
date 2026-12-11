@@ -1,0 +1,147 @@
+@import "tailwindcss";
+
+@theme {
+  --color-void: #080711;
+  --color-deep: #21113d;
+  --color-amethyst: #7045a6;
+  --color-lavender: #c5a7ff;
+  --color-blush: #e8c9e8;
+  --color-starlight: #f5f0ff;
+
+  --font-serif: "EB Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-hand: "Caveat", "Segoe Script", "Bradley Hand", cursive;
+
+  --animate-twinkle: twinkle 3.6s ease-in-out infinite;
+  --animate-float: float 7s ease-in-out infinite;
+  --animate-sway: sway 6s ease-in-out infinite;
+  --animate-glow: glow 3.2s ease-in-out infinite;
+  --animate-drift-a: drift-a 38s ease-in-out infinite alternate;
+  --animate-drift-b: drift-b 46s ease-in-out infinite alternate;
+
+  @keyframes twinkle {
+    0%, 100% { opacity: 0.35; }
+    50% { opacity: 1; }
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+  @keyframes sway {
+    0%, 100% { transform: rotate(-2.2deg); }
+    50% { transform: rotate(2.2deg); }
+  }
+  @keyframes glow {
+    0%, 100% { opacity: 0.55; transform: scale(1); }
+    50% { opacity: 1; transform: scale(1.18); }
+  }
+  @keyframes drift-a {
+    from { transform: translate3d(-4%, -2%, 0) scale(1); }
+    to { transform: translate3d(5%, 4%, 0) scale(1.12); }
+  }
+  @keyframes drift-b {
+    from { transform: translate3d(4%, 3%, 0) scale(1.08); }
+    to { transform: translate3d(-5%, -4%, 0) scale(1); }
+  }
+}
+
+html {
+  background: var(--color-void);
+  color-scheme: dark;
+  -webkit-text-size-adjust: 100%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background: var(--color-void);
+  color: var(--color-starlight);
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+  overflow-x: hidden;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-lavender);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+::selection {
+  background: rgb(197 167 255 / 0.35);
+}
+
+section[id] {
+  scroll-margin-top: 4.5rem;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.thin-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(112 69 166 / 0.5) transparent;
+}
+
+.glass {
+  background: linear-gradient(145deg, rgb(33 17 61 / 0.62), rgb(8 7 17 / 0.55));
+  border: 1px solid rgb(197 167 255 / 0.16);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 24px 60px -30px rgb(0 0 0 / 0.8);
+}
+
+/* Página de libro: papel lavanda claro sobre fondo nocturno */
+.paper {
+  color: var(--color-deep);
+  background:
+    radial-gradient(120% 90% at 0% 0%, rgb(255 255 255 / 0.65), transparent 55%),
+    linear-gradient(140deg, #f8f3ff 0%, #efe6fa 58%, #e6dbf3 100%);
+}
+
+.drop-cap > p:first-child::first-letter {
+  float: left;
+  font-size: 3.6em;
+  line-height: 0.82;
+  padding: 0.08em 0.1em 0 0;
+  color: var(--color-amethyst);
+  font-weight: 500;
+}
+
+.star-hit:focus {
+  outline: none;
+}
+.star-focus-ring {
+  opacity: 0;
+  pointer-events: none;
+}
+.star-hit:focus-visible + .star-focus-ring {
+  opacity: 1;
+}
+
+.text-glow {
+  text-shadow: 0 0 28px rgb(197 167 255 / 0.45);
+}
+
+.hand-text {
+  font-family: var(--font-hand);
+  letter-spacing: 0.01em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
